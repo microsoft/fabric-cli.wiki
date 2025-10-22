@@ -1,5 +1,4 @@
-## Common Flows
-### Adding a new Command
+## Adding a new Command
 Before starting implementation, review your new command's design with the Fabric CLI team through the relevant issue or task. Clearly describe the command's purpose, expected usage, and rationale to ensure alignment and avoid unnecessary rework.
 
 When adding a new command:

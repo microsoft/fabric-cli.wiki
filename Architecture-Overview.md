@@ -1,5 +1,3 @@
-## Architecture Overview
-
 Fabric CLI is designed with a modular architecture centered around these key concepts:
 
 ### Elements Hierarchy

@@ -1,6 +1,5 @@
-## How to build and run
 
-### Working with Docker
+## Working with Docker
 Working with Docker provides a ready-to-use development environment with all dependencies pre-installed.
 
 Prerequisites:

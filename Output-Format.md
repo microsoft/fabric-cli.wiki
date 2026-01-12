@@ -508,9 +508,3 @@ def good_command(args):
 - Verify JSON schema compliance in automated tests
 - Test error scenarios with both output formats
 - Ensure informational messages don't interfere with structured output
-
-
-
-## Related Documentation
-
-- [Output Format (User Guide)]() - End-user configuration and usage guide

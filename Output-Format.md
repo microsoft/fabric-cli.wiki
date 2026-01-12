@@ -20,7 +20,7 @@ The output format system is built on a centralized approach using utility functi
 When implementing CLI commands, always use the designated output functions to ensure consistent behavior across both text and JSON formats.
 
 #### Success Results with Data
-Use [`print_output_format()`](../../src/fabric_cli/utils/fab_ui.py:91) for command results that return data:
+Use `print_output_format()` for command results that return data:
 
 ```python
 from fabric_cli.utils import fab_ui

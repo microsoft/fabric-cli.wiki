@@ -4,11 +4,11 @@ This developer guide covers the implementation details, patterns, and best pract
 
 ## Architecture Overview
 
-The output format system is built on a centralized approach using utility functions from [`fab_ui.py`](../../src/fabric_cli/utils/fab_ui.py) that automatically handle format detection and appropriate rendering based on user configuration and command-line flags.
+The output format system is built on a centralized approach using utility functions from `fab_ui.py` that automatically handle format detection and appropriate rendering based on user configuration and command-line flags.
 
 ### Core Components
 
-- **Output Functions**: Centralized functions in [`fab_ui.py`](../../src/fabric_cli/utils/fab_ui.py) for consistent output handling
+- **Output Functions**: Centralized functions in `fab_ui.py` for consistent output handling
 - **Format Detection**: Automatic detection of user's preferred format from config and CLI flags
 - **Stream Separation**: Clear separation between results (stdout) and informational messages (stderr)
 - **Schema Consistency**: Standardized JSON structure across all commands
@@ -48,7 +48,7 @@ def command_with_data(args):
 
 #### Output Format Flags
 
-The [`print_output_format()`](../../src/fabric_cli/utils/fab_ui.py:91) function supports several formatting flags that control how data is displayed in text format:
+The `print_output_format()` function supports several formatting flags that control how data is displayed in text format:
 
 ##### `show_headers` Flag
 Controls whether table headers are displayed in text format:
@@ -181,7 +181,7 @@ def workspace_command(args):
 ```
 
 #### Error Results
-Use [`print_output_error()`](../../src/fabric_cli/utils/fab_ui.py:163) for error conditions:
+Use `print_output_error()` for error conditions:
 
 ```python
 from fabric_cli.core.fab_exceptions import FabricCLIError
@@ -459,9 +459,9 @@ def test_error_handling(self):
 ## Key Implementation Guidelines
 
 ### 1. Always Use Designated Functions
-- Use [`print_output_format()`](../../src/fabric_cli/utils/fab_ui.py:91) for success results
-- Use [`print_output_error()`](../../src/fabric_cli/utils/fab_ui.py:163) for errors
-- Use [`print_info()`](../../src/fabric_cli/utils/fab_ui.py:204), [`print_warning()`](../../src/fabric_cli/utils/fab_ui.py:151), [`print_grey()`](../../src/fabric_cli/utils/fab_ui.py:77) for informational output
+- Use `print_output_format()` for success results
+- Use `print_output_error()`for errors
+- Use `print_info()`, `print_warning()`, `print_grey()` for informational output
 
 ### 2. Never Check Output Format in Commands
 **Critical**: Do not check the value of `output_format` in command implementations. Always use the designated print functions which automatically handle format detection and rendering.
@@ -494,7 +494,7 @@ def good_command(args):
 - Maintain consistent data types (strings for IDs, booleans for flags, etc.)
 
 ### 4. Error Handling Best Practices
-- Use standardized error codes from [`fab_constant.py`](../../src/fabric_cli/core/fab_constant.py)
+- Use standardized error codes from `fab_constant.py`
 - Provide meaningful error messages
 - Always include the command context in error responses
 
